@@ -1,0 +1,15 @@
+# Render Blueprint for the SLED OR DEAD! relay server (one free web service).
+# Standalone repository (a copy of the game repo's relay/ folder): Render finds this file at the root.
+services:
+  - type: web
+    name: sled-or-dead-relay
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci
+    startCommand: node server.js
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

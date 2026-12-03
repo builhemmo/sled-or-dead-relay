@@ -1,0 +1,18 @@
+{
+  "name": "sled-or-dead-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Internet relay server for SLED OR DEAD! (WebSocket rooms, forwards game data between players).",
+  "main": "server.js",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test --test-concurrency=1 test/"
+  },
+  "dependencies": {
+    "ws": "8.22.2"
+  }
+}
